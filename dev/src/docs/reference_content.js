@@ -69,8 +69,8 @@ o.kids = [
 		{
 		id:"dot",
 		tip:"Matches any character {{getDotAll()}}.",
-		desc:"Matches any character except linebreaks.",
-		ext:" Equivalent to <code>[^\\n\\r]</code>.",
+		desc:"Matches any character except line breaks by default.",
+		ext:" With the dotall flag (<code>s</code>), it also matches line breaks.",
 		example:[".", "glib jocks vex dwarves!"],
 		token:"."
 		},
